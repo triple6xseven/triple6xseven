@@ -21,3 +21,5 @@ Local-first software, native creative tools and browser games. These are selecte
 | [Akvarium](https://github.com/triple6xseven/Akvarium) | A compact, self-contained procedural ocean. | [Dive](https://triple6xseven.github.io/Akvarium/) |
 
 Each project documents its own release status, tested scope and current work. A browser demo, source checkout and device build are not interchangeable.
+
+**Highway on iOS:** [Unsigned IPA and native Lab status](https://github.com/triple6xseven/highway#ios-ipa-downloads--unsigned-device-builds). The bundled IPA wraps the browser game; the native port is in progress.
