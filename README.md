@@ -1,6 +1,6 @@
 # triple6xseven
 
-Local-first software, native creative tools and browser games. These are selected public projects with working builds or reproducible development checks.
+I work on local-first software, native creative tools and browser games. Here are the projects you can try, with links to builds, demos and reproducible checks.
 
 ## Software
 
